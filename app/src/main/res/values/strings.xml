@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Project medisafe</string>
+    <string name="health_insurance_title">Health Insurance</string>
+    <string name="health_insurance_hint">The hospital where you have health insurance.</string>
+    <string-array name="activities">
+        <item>Entertainment</item>
+        <item>Bill</item>
+        <item>Shopping</item>
+        <item>Food</item>
+    </string-array>
+</resources>

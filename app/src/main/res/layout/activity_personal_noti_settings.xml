@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/md_theme_light_background"
+    tools:context=".PersonalNotiSettingsActivity">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@android:color/transparent"
+        app:elevation="0dp">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            app:navigationIcon="@android:drawable/ic_menu_revert"
+            app:title="ตั้งค่าข้อมูลที่จะแจ้งเตือน"
+            app:titleCentered="true"
+            app:titleTextAppearance="@style/TextAppearance.Material3.TitleLarge" />
+
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:text="เลือกข้อมูลที่จะให้แสดงบนแถบการแจ้งเตือน"
+                android:textAlignment="center"
+                android:textSize="18sp"
+                android:textAppearance="@style/TextAppearance.Material3.BodyMedium"
+                android:textColor="@color/black"
+                android:textStyle="bold" />
+
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.Material3.CardView.Elevated"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="16dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <CheckBox
+                        android:id="@+id/cbName"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="ชื่อ-นามสกุล"
+                        android:checked="true"
+                        app:buttonTint="@color/green2"/>
+
+                    <CheckBox
+                        android:id="@+id/cbDob"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="วันเกิด"
+                        android:checked="true"
+                        app:buttonTint="@color/green2"/>
+
+                    <CheckBox
+                        android:id="@+id/cbBlood"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="กรุ๊ปเลือด"
+                        android:checked="true"
+                        app:buttonTint="@color/green2"/>
+
+                    <CheckBox
+                        android:id="@+id/cbPhysique"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="น้ำหนักและส่วนสูง"
+                        android:checked="true"
+                        app:buttonTint="@color/green2"/>
+
+                    <CheckBox
+                        android:id="@+id/cbDisease"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="โรคประจำตัว"
+                        android:checked="true"
+                        app:buttonTint="@color/green2"/>
+
+                    <CheckBox
+                        android:id="@+id/cbAllergy"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="อาการแพ้"
+                        android:checked="true"
+                        app:buttonTint="@color/green2"/>
+
+                    <CheckBox
+                        android:id="@+id/cbNumber"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="เบอร์ติดต่อฉุกเฉิน"
+                        android:checked="true"
+                        app:buttonTint="@color/green2" />
+
+                    <CheckBox
+                        android:id="@+id/cbInsurance"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="สิทธิการรักษา"
+                        android:checked="true"
+                        app:buttonTint="@color/green2" />
+
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSaveSettings"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:layout_marginTop="24dp"
+                android:text="บันทึกการตั้งค่า"
+                android:backgroundTint="@color/green2"
+                android:textColor="@color/white"
+                android:textAppearance="@style/TextAppearance.Material3.TitleMedium"
+                app:cornerRadius="12dp" />
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
